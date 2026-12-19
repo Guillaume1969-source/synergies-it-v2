@@ -23,4 +23,4 @@ Puis ouvrir `http://localhost:4174`.
 
 ## GitHub Pages
 
-Publier le contenu de ce dossier dans un dépôt GitHub distinct, puis dans **Settings > Pages**, sélectionner **Deploy from a branch**, la branche `main` et le dossier `/ (root)`.
+Le site est déployé automatiquement depuis la racine du dépôt à chaque push sur `main`, par le workflow `.github/workflows/deploy-pages.yml`. Il peut aussi être lancé manuellement depuis l'onglet **Actions**. Dans **Settings > Pages**, la source de publication doit être **GitHub Actions**. Le domaine personnalisé configuré est `www.synergies-it.fr`.
